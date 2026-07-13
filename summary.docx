@@ -1,0 +1,43 @@
+Executive Summary
+
+A sales forecasting system was developed using historical Superstore sales data. Three forecasting techniques—SARIMA, Prophet, and XGBoost—were evaluated to predict future sales. XGBoost delivered the best overall performance and was selected as the final forecasting model. The project also included anomaly detection and product demand segmentation to support inventory planning and business decision-making.
+
+Key Findings
+Technology and Office Supplies contributed significantly to total revenue.
+Sales showed clear seasonal trends with increased demand during year-end months.
+The West region demonstrated strong sales performance over time.
+The monthly sales series exhibited an upward trend with recurring seasonal patterns.
+Forecast Summary
+
+The XGBoost model was selected because it achieved the lowest MAE and MAPE among the evaluated models. Based on the model's predictions, sales are expected to remain stable with moderate growth over the next three months.
+
+Anomaly Detection
+
+Two methods—Isolation Forest and Z-Score detection—identified unusual sales weeks.
+
+Possible causes include:
+
+Festival and holiday promotions
+Year-end discount campaigns
+Supply chain disruptions
+Inventory shortages
+Product Demand Segmentation
+
+Products were grouped into three demand clusters:
+
+High-volume stable products
+Growing demand products
+Low-volume volatile products
+
+Recommended inventory strategies:
+
+Maintain high stock for stable products.
+Gradually increase inventory for growing products.
+Use demand-driven replenishment for volatile products.
+Business Recommendations
+Increase inventory before seasonal demand peaks.
+Focus marketing efforts on high-growth product categories.
+Monitor anomalies regularly to identify operational issues and unexpected market changes.
+Limitation
+
+The forecasting models rely solely on historical sales data. External factors such as economic conditions, competitor actions, and promotional campaigns were not included and may affect forecast accuracy.
